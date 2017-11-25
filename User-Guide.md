@@ -38,7 +38,7 @@ You can edit the custom fields value for estimated workload / done workload / pr
 
 ## Workload analysis
 Go to Workload > Analysis to get the analysis result available for your projects as shown below:
-**TBD**
+![Workload analysis example](https://github.com/mantisbt-plugins/workload/blob/master/wiki/workload_analysis_2_3_X.png)
 
 > Two points of attention about traceability analysis:
 > * Please verify the project filter settings in order to view the correct analysis results
