@@ -47,7 +47,7 @@ Otherwise you won't be able to see any analysis results.
 
 ## Remaining workload
 Go to Workload > Remaining to get the remaining workload as shown below:
-**TBD**
+![Remaining workload](https://github.com/mantisbt-plugins/workload/blob/master/wiki/workload_remaining_2_3_X.png)
 
 You could filter the remaining workload by project, product version, issue identifier and issue handler.
 
