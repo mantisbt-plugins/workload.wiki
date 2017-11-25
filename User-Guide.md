@@ -34,7 +34,7 @@ Once you created some custom fields in MantisBT, we are able to select them in t
 # Usage
 ## Update workload / progress
 You can edit the custom fields value for estimated workload / done workload / progress from the view issue details as shown below:
-**TBD**
+![Issue custom fields](https://github.com/mantisbt-plugins/workload/blob/master/wiki/issue_custom_field_2_3_X.png)
 
 ## Workload analysis
 Go to Workload > Analysis to get the analysis result available for your projects as shown below:
