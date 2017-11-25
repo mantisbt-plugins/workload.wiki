@@ -59,7 +59,7 @@ Otherwise you won't be able to see any remaining workload.
 
 ## Change log
 Go to Workload > Change log to get the workload of past projects as shown below:
-**TBD**
+![Change log](https://github.com/mantisbt-plugins/workload/blob/master/wiki/workload_change_2_3_X.png)
 
 You could filter the workload by project, product version, issue identifier and issue handler.
 
