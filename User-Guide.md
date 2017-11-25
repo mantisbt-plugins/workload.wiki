@@ -21,7 +21,7 @@ If no custom fields are configured in Mantis BT, the plugin configuration page d
 ![Default configuration view](https://github.com/mantisbt-plugins/workload/blob/master/wiki/config_default_2_3_X.png)
 
 To create new custom fields in Mantis BT, go to page Manage > Manage Custom Fields and click the **New Custom Field** button after indicating the name of this new custom field. Once clicked, a new configuration page is opened as shown below:
-**TBD**
+![Custom field configuration page](https://github.com/mantisbt-plugins/workload/blob/master/wiki/config_custom_field_2_3_X.png)
 
 > Two points of attention about custom fields configuration:
 > * Please verify that each custom field is associated to the projects where you want to use the plugin.
