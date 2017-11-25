@@ -29,7 +29,7 @@ To create new custom fields in Mantis BT, go to page Manage > Manage Custom Fiel
 Otherwise you won't be able to change their values and/or see their value on the plugin pages.
 
 Once you created some custom fields in MantisBT, we are able to select them in the plugin configuration page as shown below:
-**TBD**
+![Custom fields selection](https://github.com/mantisbt-plugins/workload/blob/master/wiki/config_select_custom_field_2_3_X.png)
 
 # Usage
 ## Update workload / progress
