@@ -6,7 +6,7 @@ As for any Mantis BT plugin:
 
 # Configuration
 Once installed, you can click the **Workload** link to open the plugin configuration page as shown below:
-**TBD**
+![Workload link](https://github.com/mantisbt-plugins/workload/blob/master/wiki/config_link_2_3_X.png)
 
 The plugin configuration page allows you to select:
 * the percentage of higher remaining work to warn about
