@@ -18,7 +18,7 @@ The plugin configuration page allows you to select:
 
 ## Custom fields selection
 If no custom fields are configured in Mantis BT, the plugin configuration page displays by default the message "No string custom field found" as shown below:
-**TBD**
+![Default configuration view](https://github.com/mantisbt-plugins/workload/blob/master/wiki/config_default_2_3_X.png)
 
 To create new custom fields in Mantis BT, go to page Manage > Manage Custom Fields and click the **New Custom Field** button after indicating the name of this new custom field. Once clicked, a new configuration page is opened as shown below:
 **TBD**
